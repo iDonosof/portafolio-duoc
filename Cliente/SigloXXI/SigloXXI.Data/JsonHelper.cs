@@ -1,4 +1,4 @@
-﻿using Newtonsoft.Json;
+using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 using RestSharp;
 using RestSharp.Authenticators;
@@ -15,7 +15,7 @@ namespace SigloXXI.Data
     {
         public static string Token { get; set; }
 
-        public static string Url { get; set; } = "http://localhost:8082";
+        public static string Url { get; set; } = Environment.GetEnvironmentVariable("API_URL") ?? "http://localhost:8082";
         //public static string Url { get; set; } = "http://weasdf.ddns.net:8082";
 
         public static T Get(Dictionary<string, string> queryParams, string metodo)

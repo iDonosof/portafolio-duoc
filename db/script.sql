@@ -6,6 +6,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -16,6 +17,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -26,6 +28,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -36,6 +39,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -46,6 +50,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -56,6 +61,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -66,6 +72,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -76,6 +83,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -86,6 +94,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -96,6 +105,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -106,6 +116,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -116,6 +127,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 BEGIN
@@ -126,6 +138,7 @@ EXCEPTION
             RAISE;
         END IF;
 END;
+/
 
 
 -- Create tables with Oracle-friendly types

@@ -1,4 +1,4 @@
-version: '3.8'
+version: "3.8"
 
 services:
   db-oracle:
@@ -14,7 +14,11 @@ services:
     networks:
       - Veranum
     healthcheck:
-      test: ["CMD-SHELL", "until nc -z localhost 1521; do echo waiting for oracle; sleep 5; done"]
+      test:
+        [
+          "CMD-SHELL",
+          "until nc -z localhost 1521; do echo waiting for oracle; sleep 5; done",
+        ]
       interval: 10s
       retries: 30
 
@@ -32,6 +36,20 @@ services:
     depends_on:
       db-oracle:
         condition: service_healthy
+    networks:
+      - Veranum
+
+  cliente-sigloxxi:
+    build:
+      context: ./Cliente/SigloXXI
+      dockerfile: Dockerfile
+    container_name: cliente-sigloxxi
+    ports:
+      - "8080:8080"
+    environment:
+      - API_URL=http://server-spring-boot:8082
+    depends_on:
+      - server-spring-boot
     networks:
       - Veranum
 
