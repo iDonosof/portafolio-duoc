@@ -105,7 +105,7 @@ public class carritoActivity extends AppCompatActivity {
                 if(ordenSQLiteHelper.getAllOrdenHId(db2).size()==1){
                     ordenHId = ordenSQLiteHelper.getAllOrdenHId(db2).get(0);
                     final iToken tk = ServiceGenerator.createService(iToken.class,".net","123");
-                    Call<Token> tokenCall = tk.getToken("FINANZAS","ASDF","password");
+                    Call<Token> tokenCall = tk.getToken("FINANZAS","asd123asd","password");
                     tokenCall.enqueue(new Callback<Token>() {
                         @Override
                         public void onResponse(Call<Token> call, Response<Token> response)
@@ -229,7 +229,7 @@ public class carritoActivity extends AppCompatActivity {
 
 
                     final iToken tk = ServiceGenerator.createService(iToken.class,".net","123");
-                    Call<Token> tokenCall = tk.getToken("FINANZAS","ASDF","password");
+                    Call<Token> tokenCall = tk.getToken("FINANZAS","asd123asd","password");
                     tokenCall.enqueue(new Callback<Token>() {
                         @Override
                         public void onResponse(Call<Token> call, Response<Token> response)

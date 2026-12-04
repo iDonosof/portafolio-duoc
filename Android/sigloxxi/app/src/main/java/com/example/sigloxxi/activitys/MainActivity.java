@@ -58,19 +58,18 @@ public class MainActivity extends AppCompatActivity {
         if(tokenKey.getAccess_token() == null)
         {
             final iToken tk = ServiceGenerator.createService(iToken.class,".net","123");
-            Call<Token> tokenCall = tk.getToken("FINANZAS","ASDF","password");
+            Call<Token> tokenCall = tk.getToken("FINANZAS","asd123asd","password");
             tokenCall.enqueue(new Callback<Token>() {
                 @Override
                 public void onResponse(Call<Token> call, Response<Token> response)
                 {
-                    if(response.code()==200){
+                    if(response.code()==200 && response.body()!=null){
                         tokenKey.setAccess_token(response.body().getAccess_token());
                         tokenKey.setExpires_in(response.body().getExpires_in());
                         tokenKey.setRefresh_token(response.body().getRefresh_token());
                         tokenKey.setJti(response.body().getJti());
-
+                        System.out.println(response.body().getAccess_token());
                     }
-                    System.out.println(response.body().getAccess_token());
                 }
 
                 @Override
